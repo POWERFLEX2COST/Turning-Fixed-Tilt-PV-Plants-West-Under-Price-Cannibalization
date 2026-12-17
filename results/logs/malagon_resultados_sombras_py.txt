@@ -1,0 +1,93 @@
+...\site-packages\pvlib\iam.py:306: RuntimeWarning: overflow encountered in exp
+  iam = (1 - np.exp(-cosd(aoi) / a_r)) / (1 - np.exp(-1 / a_r))
+== [1] Tabla de maximos con sombreado (referencia 36/0)
+  36/0: E 1735.4 (sin sombras 1745.0); max produccion [  35.            0.         1735.76728889]
+  2019   83.48   48.10 | 34/ -3   83.53  1735.1   48.14   0.07 % (+0.05 EUR/kWp) | captado 36/0 = 101 % de la media 47.68
+  2020   57.47   33.12 | 37/ -1   57.49  1734.6   33.14   0.03 % (+0.02 EUR/kWp) | captado 36/0 = 98 % de la media 33.96
+  2021  179.24  103.28 | 40/ -1  179.51  1729.7  103.78   0.15 % (+0.28 EUR/kWp) | captado 36/0 = 92 % de la media 111.94
+  2022  263.34  151.74 | 34/ -5  263.63  1734.0  152.04   0.11 % (+0.29 EUR/kWp) | captado 36/0 = 91 % de la media 167.52
+  2023  120.10   69.20 | 35/ -4  120.20  1734.7   69.29   0.08 % (+0.10 EUR/kWp) | captado 36/0 = 79 % de la media 87.11
+  2024   68.44   39.44 | 39/ -2   68.53  1731.5   39.58   0.13 % (+0.09 EUR/kWp) | captado 36/0 = 63 % de la media 63.04
+  2025   57.20   32.96 | 41/ +0   57.40  1727.5   33.23   0.36 % (+0.20 EUR/kWp) | captado 36/0 = 50 % de la media 65.29
+  2026   41.34   23.82 | 40/ -2   41.46  1729.4   23.97   0.27 % (+0.11 EUR/kWp) | captado 36/0 = 37 % de la media 64.19
+  2027   29.82   17.18 | 42/+10   29.96  1718.5   17.43   0.46 % (+0.14 EUR/kWp) | captado 36/0 = 27 % de la media 63.09
+  2028   22.55   12.99 | 48/+34   22.99  1618.8   14.20   1.97 % (+0.44 EUR/kWp) | captado 36/0 = 21 % de la media 62.00
+  2029   17.74   10.22 | 57/+53   18.97  1449.6   13.09   6.94 % (+1.23 EUR/kWp) | captado 36/0 = 17 % de la media 60.90
+  2030   14.38    8.28 | 63/+68   15.87  1298.4   12.22  10.38 % (+1.49 EUR/kWp) | captado 36/0 = 14 % de la media 59.80
+  2031   12.11    6.98 | 67/+73   14.11  1225.1   11.52  16.54 % (+2.00 EUR/kWp) | captado 36/0 = 12 % de la media 58.44
+  2032    9.83    5.66 | 69/+76   12.38  1185.7   10.45  26.02 % (+2.56 EUR/kWp) | captado 36/0 = 10 % de la media 57.08
+  2033    8.60    4.96 | 70/+78   11.31  1162.5    9.73  31.40 % (+2.70 EUR/kWp) | captado 36/0 = 9 % de la media 55.72
+  2034    7.72    4.45 | 71/+80   10.51  1138.7    9.23  36.10 % (+2.79 EUR/kWp) | captado 36/0 = 8 % de la media 54.36
+  2035    6.94    4.00 | 72/+81    9.77  1122.0    8.71  40.77 % (+2.83 EUR/kWp) | captado 36/0 = 8 % de la media 53.00
+  perdida de energia por sombreado: max 6.6 %, en 36/0 0.5 %, en el maximo 2035 6.2 %
+  superficie 2025: max 57.40, peor 26.07 EUR/kWp
+  superficie 2035: max 9.77, peor 5.32 EUR/kWp
+  perdida de ingreso 2035 por sombreado: en el maximo 31.3 %, en 36/0 5.2 %
+  2027: maximo sin sombras 62/+58 en la planta sombreada: -6.4 %
+  2030: maximo sin sombras 72/+77 con sombras rinde 99.3 % del maximo sombreado
+  2035: maximo sin sombras 76/+83 con sombras rinde 99.9 % del maximo sombreado
+== [2] Perdidas por angulo de incidencia (con sombreado)
+  36/+0: perdida IAM 2.8 %
+  72/+81: perdida IAM 4.0 %
+== [3] Descomposicion: maximo y ganancia sobre 36/0
+  2026: Base 40/-2   0.3 | S1 39/-3   0.2 | S2 40/-1   0.2 | S0 39/-2   0.1 | C24 40/-1   0.3
+  2027: Base 42/+10   0.5 | S1 40/+15   0.5 | S2 40/+0   0.2 | S0 39/-1   0.1 | C24 41/+12   0.5
+  2028: Base 48/+34   2.0 | S1 54/+47   3.6 | S2 40/+0   0.2 | S0 39/+0   0.1 | C24 49/+35   2.3
+  2029: Base 57/+53   6.9 | S1 60/+62   9.3 | S2 40/+0   0.2 | S0 39/+0   0.1 | C24 57/+54   7.3
+  2030: Base 63/+68  10.4 | S1 63/+69  12.6 | S2 41/+0   0.3 | S0 39/-1   0.2 | C24 63/+68  10.5
+  2031: Base 67/+73  16.5 | S1 67/+74  18.6 | S2 41/-1   0.3 | S0 39/-1   0.2 | C24 66/+73  16.4
+  2032: Base 69/+76  26.0 | S1 69/+77  28.8 | S2 41/+0   0.3 | S0 39/-1   0.1 | C24 69/+76  25.9
+  2033: Base 70/+78  31.4 | S1 70/+79  34.7 | S2 41/+0   0.3 | S0 39/+0   0.1 | C24 70/+78  31.3
+  2034: Base 71/+80  36.1 | S1 71/+81  39.8 | S2 41/+0   0.3 | S0 39/+0   0.1 | C24 71/+79  35.8
+  2035: Base 72/+81  40.8 | S1 71/+82  44.6 | S2 41/+0   0.3 | S0 39/+0   0.1 | C24 72/+80  40.4
+  Base: 2035 solo tilt (az 0) -> 35; ingreso maximo 2035 9.77
+  S1: 2035 solo tilt (az 0) -> 32; ingreso maximo 2035 9.66
+  S2: 2035 solo tilt (az 0) -> 41; ingreso maximo 2035 47.23
+  S0: 2035 solo tilt (az 0) -> 39; ingreso maximo 2035 43.31
+  C24: 2035 solo tilt (az 0) -> 35; ingreso maximo 2035 9.77
+  C24 vs base 2027-2035: |dtilt| <= 1.0, |daz| <= 2.0, |dganancia| <= 0.3 pp
+== [4] Q2: precios observados ago 2025 - jul 2026, mejor tilt por azimut
+  Sur: tilt 36, 46.56 EUR/kWp
+  20: W tilt 36   99.5 % | E tilt 36   99.0 %
+  40: W tilt 37   97.2 % | E tilt 36   96.3 %
+  60: W tilt 33   92.9 % | E tilt 32   91.7 %
+  80: W tilt 23   87.3 % | E tilt 25   86.2 %
+  90: W tilt 17   84.7 % | E tilt 1   83.9 %
+  W-E (az 1-90): -0.08 a 1.19 pp; positivo en todos: False; en 20-90: 0.53 a 1.19
+  mejor orientacion: 35/-3, +0.02 % sobre el Sur
+== [5] Espejo Este/Oeste por anio (mejor tilt por azimut, % del mejor Sur)
+  2019: Este delante en az 1-90 (90), max 1.25 en 51; Oeste max -0.05 en 1; +-40: -1.2, +-90: -0.1
+  2020: Este delante en az 1-90 (90), max 0.77 en 53; Oeste max -0.03 en 1; +-40: -0.7, +-90: -0.0
+  2021: Este delante en az 1-90 (90), max 0.63 en 56; Oeste max -0.01 en 1; +-40: -0.6, +-90: -0.0
+  2022: Este delante en az 1-90 (90), max 1.94 en 51; Oeste max -0.07 en 1; +-40: -1.8, +-90: -0.2
+  2023: Este delante en az 1-90 (90), max 1.71 en 52; Oeste max -0.07 en 1; +-40: -1.6, +-90: -0.2
+  2024: Este delante en az 1-90 (90), max 1.38 en 58; Oeste max -0.04 en 1; +-40: -1.2, +-90: -0.1
+  2025: Este delante en az 1-73 (38), max 0.12 en 28; Oeste max 0.19 en 83; +-40: 0.0, +-90: 0.2
+  2026: Este delante en az 1-90 (90), max 1.09 en 70; Oeste max -0.03 en 1; +-40: -0.7, +-90: -0.6
+  2027: Oeste delante en todos; Oeste max 3.19 en 74; +-40: 2.4, +-90: 3.1
+  2028: Oeste delante en todos; Oeste max 8.11 en 74; +-40: 6.1, +-90: 7.9
+  2029: Oeste delante en todos; Oeste max 13.22 en 76; +-40: 10.0, +-90: 12.9
+  2030: Oeste delante en todos; Oeste max 13.52 en 77; +-40: 9.6, +-90: 13.2
+  2031: Oeste delante en todos; Oeste max 18.79 en 77; +-40: 13.8, +-90: 18.3
+  2032: Oeste delante en todos; Oeste max 27.83 en 76; +-40: 21.5, +-90: 27.4
+  2033: Oeste delante en todos; Oeste max 33.28 en 77; +-40: 25.9, +-90: 32.9
+  2034: Oeste delante en todos; Oeste max 38.49 en 77; +-40: 30.0, +-90: 38.1
+  2035: Oeste delante en todos; Oeste max 43.92 en 77; +-40: 34.4, +-90: 43.6
+== [6] Apendice B: sensibilidad por ejes
+  2019 34/-3 | az -18..+14 | tilt 26-43 | 36/0  99.9 | az solo -3 (100.0) | tilt solo 34 (100.0)
+  2020 37/-1 | az -15..+14 | tilt 29-46 | 36/0 100.0 | az solo -2 (100.0) | tilt solo 37 (100.0)
+  2021 40/-1 | az -14..+12 | tilt 31-48 | 36/0  99.8 | az solo -1 ( 99.9) | tilt solo 40 (100.0)
+  2022 34/-5 | az -20..+12 | tilt 26-43 | 36/0  99.9 | az solo -5 (100.0) | tilt solo 34 ( 99.9)
+  2023 35/-4 | az -20..+13 | tilt 27-43 | 36/0  99.9 | az solo -4 (100.0) | tilt solo 35 ( 99.9)
+  2024 39/-2 | az -16..+13 | tilt 30-47 | 36/0  99.9 | az solo -3 ( 99.9) | tilt solo 39 (100.0)
+  2025 41/+0 | az -14..+15 | tilt 33-50 | 36/0  99.6 | az solo -1 ( 99.7) | tilt solo 41 (100.0)
+  2026 40/-2 | az -18..+16 | tilt 32-49 | 36/0  99.7 | az solo -3 ( 99.8) | tilt solo 41 (100.0)
+  2027 42/+10 | az -13..+27 | tilt 33-51 | 36/0  99.5 | az solo +13 ( 99.7) | tilt solo 41 ( 99.9)
+  2028 48/+34 | az +13..+54 | tilt 38-60 | 36/0  98.1 | az solo +19 ( 99.2) | tilt solo 41 ( 98.4)
+  2029 57/+53 | az +41..+74 | tilt 45-70 | 36/0  93.5 | az solo +52 ( 97.2) | tilt solo 40 ( 93.7)
+  2030 63/+68 | az +52..+81 | tilt 50-76 | 36/0  90.6 | az solo +58 ( 95.9) | tilt solo 40 ( 90.8)
+  2031 67/+73 | az +60..+85 | tilt 53-80 | 36/0  85.8 | az solo +67 ( 94.8) | tilt solo 39 ( 85.9)
+  2032 69/+76 | az +65..+91 | tilt 55-82 | 36/0  79.4 | az solo +77 ( 94.2) | tilt solo 36 ( 79.4)
+  2033 70/+78 | az +67..+93 | tilt 56-83 | 36/0  76.1 | az solo +80 ( 93.8) | tilt solo 36 ( 76.1)
+  2034 71/+80 | az +68..+95 | tilt 57-84 | 36/0  73.5 | az solo +82 ( 93.5) | tilt solo 35 ( 73.5)
+  2035 72/+81 | az +69..+95 | tilt 58-85 | 36/0  71.0 | az solo +83 ( 93.4) | tilt solo 35 ( 71.0)

@@ -1,0 +1,7 @@
+numpy>=2.4
+pandas>=3.0
+scipy>=1.18
+matplotlib>=3.11
+pvlib>=0.15
+openpyxl
+requests

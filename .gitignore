@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.claude/
+code/cache/gem/
+code/cache/naturalearth/
+code/figuras_tilt_azimut/

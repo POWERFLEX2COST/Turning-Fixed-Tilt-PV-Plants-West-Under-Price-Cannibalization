@@ -1,0 +1,51 @@
+1. TMY Malagón...
+2. Posición solar...
+3. Precios 2019-2035 (histórico real + proyección) alineados al TMY...
+   2019: media  47.68 €/MWh  (horas <=0: 0)
+   2020: media  34.00 €/MWh  (horas <=0: 0)
+   2021: media 111.93 €/MWh  (horas <=0: 0)
+   2022: media 167.52 €/MWh  (horas <=0: 3)
+   2023: media  87.10 €/MWh  (horas <=0: 109)
+   2024: media  63.20 €/MWh  (horas <=0: 779)
+   2025: media  65.29 €/MWh  (horas <=0: 797)
+   2026: media  64.20 €/MWh  (horas <=0: 1035)
+   2027: media  63.10 €/MWh  (horas <=0: 1456)
+   2028: media  61.89 €/MWh  (horas <=0: 2030)
+   2029: media  60.91 €/MWh  (horas <=0: 2335)
+   2030: media  59.81 €/MWh  (horas <=0: 2590)
+   2031: media  58.45 €/MWh  (horas <=0: 2756)
+   2032: media  56.91 €/MWh  (horas <=0: 2883)
+   2033: media  55.73 €/MWh  (horas <=0: 3024)
+   2034: media  54.37 €/MWh  (horas <=0: 3129)
+   2035: media  53.01 €/MWh  (horas <=0: 3182)
+4. Barrido tilt x azimut (21931 combinaciones x 17 años)...
+
+=== Configuraciones óptimas por año ===
+ Anio    Periodo  Prod_tilt  Prod_az  Prod_ingreso  Ing_tilt  Ing_az  Ing_ingreso  Ing_energia  Ing_precio_captado  Gain_ing_vs_prod_EUR_kWp  Gain_ing_vs_prod_pct  Ing_es_borde  Precio_tilt  Precio_az  Precio_captado_max  Precio_ingreso
+ 2019  Historico         36        0         83.92        36      -3        83.96       1744.3               48.13                      0.03                  0.04         False           62       -115               49.53           47.37
+ 2020  Historico         36        0         57.86        39      -1        57.93       1743.2               33.23                      0.07                  0.12         False           90        -10               34.75           40.65
+ 2021  Historico         36        0        180.79        42       0       181.59       1737.9              104.49                      0.80                  0.44         False           90         -3              113.42          132.78
+ 2022  Historico         36        0        264.69        36      -5       264.93       1743.2              151.98                      0.23                  0.09         False           90       -112              163.79          127.38
+ 2023  Historico         36        0        120.83        36      -5       120.92       1743.2               69.37                      0.08                  0.07         False           90       -110               77.97           61.84
+ 2024  Historico         36        0         69.24        42      -2        69.58       1737.3               40.05                      0.33                  0.48         False           90        -77               45.36           46.17
+ 2025  Historico         36        0         57.88        45       3        58.45       1729.0               33.81                      0.57                  0.98         False           90        112               41.00           32.39
+ 2026 Proyectado         36        0         41.92        47     -20        42.33       1694.3               24.99                      0.42                  0.99         False           90        118               35.49           26.30
+ 2027 Proyectado         36        0         30.37        62      58        32.78       1440.2               22.76                      2.41                  7.95         False           90        118               31.10           23.04
+ 2028 Proyectado         36        0         23.07        68      68        27.69       1323.5               20.92                      4.62                 20.02         False           90        118               27.78           20.59
+ 2029 Proyectado         36        0         18.24        71      74        24.32       1255.5               19.37                      6.08                 33.30         False           90        119               25.31           18.55
+ 2030 Proyectado         36        0         14.86        72      77        21.07       1225.5               17.19                      6.21                 41.81         False           90        120               22.40           16.24
+ 2031 Proyectado         36        0         12.58        74      78        19.31       1199.3               16.10                      6.74                 53.56         False           90        120               20.78           15.06
+ 2032 Proyectado         36        0         10.27        75      81        17.42       1167.1               14.92                      7.15                 69.65         False           90        120               19.01           13.77
+ 2033 Proyectado         36        0          9.02        75      82        16.16       1159.5               13.94                      7.14                 79.13         False           90        120               17.76           12.87
+ 2034 Proyectado         36        0          8.12        75      82        15.17       1159.5               13.08                      7.05                 86.90         False           90        120               16.79           12.17
+ 2035 Proyectado         36        0          7.32        76      83        14.26       1142.1               12.48                      6.94                 94.76         False           90        120               15.88           11.51
+
+=== Orientación fija óptima para el ingreso acumulado 2026-2035 (descuento 6%) ===
+  Óptima vida útil : tilt 68°  azimut +70°  VP ingreso = 185.8 €/kWp
+  Producción máx.  : tilt 36°  azimut +0°  VP ingreso = 150.2 €/kWp
+  Diferencia absoluta de VP: +35.5 €/kWp (la orientación de producción rinde ~0 acumulado: el % no es informativo)
+
+Tabla -> code\configs_optimas_2025_2035.csv
+Figuras -> code\figuras_tilt_azimut\06_deriva_orientacion_optima.png
+           code\figuras_tilt_azimut\07_ingreso_por_estrategia.png
+           code\figuras_tilt_azimut\08_ganancia_vs_produccion_max.png

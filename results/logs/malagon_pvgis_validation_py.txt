@@ -1,0 +1,20 @@
+Querying PVGIS PVcalc...
+  2019: tilt=34 az=-3 -> PVGIS 1645.5 kWh/kWp
+  2020: tilt=37 az=-1 -> PVGIS 1646.12 kWh/kWp
+  2021: tilt=40 az=-1 -> PVGIS 1643.2 kWh/kWp
+  2022: tilt=34 az=-5 -> PVGIS 1645.4 kWh/kWp
+  2023: tilt=35 az=-4 -> PVGIS 1646.01 kWh/kWp
+  2024: tilt=39 az=-2 -> PVGIS 1644.56 kWh/kWp
+  2025: tilt=41 az=0 -> PVGIS 1641.08 kWh/kWp
+  2026: tilt=40 az=-2 -> PVGIS 1643.18 kWh/kWp
+  2027: tilt=42 az=10 -> PVGIS 1630.62 kWh/kWp
+  2028: tilt=48 az=34 -> PVGIS 1544.03 kWh/kWp
+  2029: tilt=57 az=53 -> PVGIS 1394.61 kWh/kWp
+  2030: tilt=63 az=68 -> PVGIS 1248.93 kWh/kWp
+  2031: tilt=67 az=73 -> PVGIS 1174.42 kWh/kWp
+  2032: tilt=69 az=76 -> PVGIS 1132.49 kWh/kWp
+  2033: tilt=70 az=78 -> PVGIS 1107.26 kWh/kWp
+  2034: tilt=71 az=80 -> PVGIS 1081.34 kWh/kWp
+  2035: tilt=72 az=81 -> PVGIS 1062.45 kWh/kWp
+saved results\validacion_pvgis\pvgis_validation_table4.xlsx
+saved results\validacion_pvgis\fig_pvgis_validation.png

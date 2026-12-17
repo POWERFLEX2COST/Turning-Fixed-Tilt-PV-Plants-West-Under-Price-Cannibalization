@@ -1,0 +1,5 @@
+saved results\sensibilidad_ejes\sensibilidad_ejes_tilt_azimut.xlsx
+saved results\sensibilidad_ejes\fig_sensibilidad_azimut.png
+saved results\sensibilidad_ejes\fig_sensibilidad_tilt.png
+saved results\sensibilidad_ejes\fig_sensibilidad_azimut_prodopt.png
+saved results\sensibilidad_ejes\fig_sensibilidad_tilt_prodopt.png
